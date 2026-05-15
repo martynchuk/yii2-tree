@@ -1,0 +1,39 @@
+{
+    "name": "martynchuk/yii2-tree",
+    "description": "Yii2 nested sets category tree with drag-and-drop admin",
+    "type": "yii2-extension",
+    "version": "1.0.0",
+    "keywords": [
+        "yii2",
+        "extension",
+        "tree",
+        "nested-set",
+        "category",
+        "sortable"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/martynchuk/yii2-tree",
+    "support": {
+        "issues": "https://github.com/martynchuk/yii2-tree/issues",
+        "source": "https://github.com/martynchuk/yii2-tree"
+    },
+    "authors": [
+        {
+            "name": "Yurii Martynchuk",
+            "email": "yura@martynchuk.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.1.0",
+        "yiisoft/yii2": "~2.0.0",
+        "creocoder/yii2-nested-sets": "~0.9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "martynchuk\\yii2tree\\": "src/"
+        }
+    },
+    "extra": {
+        "bootstrap": "martynchuk\\yii2tree\\Bootstrap"
+    }
+}
